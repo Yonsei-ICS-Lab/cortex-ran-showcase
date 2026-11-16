@@ -1,4 +1,5 @@
 // CORTEX-RAN project showcase: a static page built from platform.json and projects.json.
+import { renderTeam } from "./team.js";
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -66,3 +67,4 @@ function renderCards() {
 renderFilters();
 renderCards();
 
+renderTeam(platform);

@@ -122,16 +122,13 @@ a.nav-ics:hover .full { color: var(--cx-brand); }
 .diagram img { display: block; width: 100%; min-width: 900px; height: auto; }
 
 
-/* ---- team page ---- */
-.team-hero { padding-top: 72px; padding-bottom: 24px; }
-.team-hero h1 { margin: 8px 0 14px; font-size: clamp(36px, 5vw, 56px); font-weight: 700; }
-.team-hero h1 span { color: var(--cx-brand); }
-.pi { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: var(--cx-sp-8); padding: var(--cx-sp-8); align-items: center; }
-.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--cx-gap); }
+/* ---- team ---- */
+.pi { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: var(--cx-sp-8); padding: var(--cx-sp-6) var(--cx-sp-8); align-items: center; margin-bottom: var(--cx-gap); }
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--cx-gap); }
 .person { padding: var(--cx-sp-6); display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--cx-sp-3); }
 .ph { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; display: grid; place-items: center; flex: none;
   background: #15233d; border: 1px solid #2c4370; color: var(--cx-brand); font-size: 40px; font-weight: 700; }
-.pi .ph { width: 200px; height: 200px; font-size: 60px; }
+.pi .ph { width: 160px; height: 160px; font-size: 52px; }
 .p-name { margin: 0; font-size: var(--cx-fs-xl); font-weight: 600; color: var(--cx-text-1); }
 .pi .p-name { font-size: var(--cx-fs-2xl); }
 .p-role { color: var(--cx-brand); font-size: var(--cx-fs-m); font-weight: 600; }
