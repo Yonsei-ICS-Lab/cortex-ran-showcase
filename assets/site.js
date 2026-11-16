@@ -65,3 +65,27 @@ function renderCards() {
 
 renderFilters();
 renderCards();
+
+/* ------------------------------------------------------------ team (platform.json "team") */
+// Each person's projects come from the "authors" field of projects.json, so they stay in sync.
+function renderTeam() {
+  const team = platform.team;
+  $("team").hidden = !team;
+  if (!team) return;
+  const projOf = (name) => projects.filter((p) => (p.authors || "").includes(name));
+  const initials = (n) => n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("");
+  const chips = (name) => projOf(name).map((p) => `<span class="m-proj" style="--c:${esc(p.color || "")}">${esc(p.short || p.name)}</span>`).join("");
+  $("teamIntro").textContent = team.intro || "";
+  $("members").innerHTML = (team.members || []).map((m) => `
+    <div class="member cx-card">
+      <div class="m-hd"><span class="m-av">${esc(initials(m.name))}</span>
+        <div>${m.url ? `<a class="m-name" href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a>` : `<b class="m-name">${esc(m.name)}</b>`}
+          ${m.role ? `<span class="m-role">${esc(m.role)}</span>` : ""}</div></div>
+      ${m.focus ? `<p class="m-focus">${esc(m.focus)}</p>` : ""}
+      <div class="m-projs">${chips(m.name)}</div>
+    </div>`).join("");
+  const co = team.collaborators || [];
+  $("collab").innerHTML = co.length ? `<span class="filter-k">COLLABORATORS</span><div class="collab-list">${co.map((m) =>
+    `<span class="co">${m.url ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a>` : esc(m.name)}${m.role ? ` <small>${esc(m.role)}</small>` : ""}</span>`).join("")}</div>` : "";
+}
+renderTeam();

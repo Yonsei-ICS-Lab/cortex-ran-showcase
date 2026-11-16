@@ -283,5 +283,96 @@
         ]
       ]
     }
-  ]
+  ],
+  "team": {
+    "intro": "CORTEX-RAN is built by the ICS Lab at Yonsei University (led by Prof. Jemin Lee) together with academic and industry collaborators. Every project on this page is one piece of the same platform.",
+    "members": [
+      {
+        "name": "Jemin Lee",
+        "role": "Principal Investigator",
+        "focus": "",
+        "url": "https://sites.google.com/site/jeminleeweb/home"
+      },
+      {
+        "name": "Lingyan Bao",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Seungmin Sim",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Wonjoon Lee",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Jinhyeok Hwang",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Hyeonji Hwang",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Junhyeong Jo",
+        "role": "",
+        "focus": "",
+        "url": ""
+      }
+    ],
+    "collaborators": [
+      {
+        "name": "Seong-Lyun Kim",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Youngpo Lee",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Ngo Van Tuan",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Nguyen Thanh Tam",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Ngo Van Mao",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Binbin Chen",
+        "role": "",
+        "focus": "",
+        "url": ""
+      },
+      {
+        "name": "Tony Quek",
+        "role": "",
+        "focus": "",
+        "url": ""
+      }
+    ]
+  }
 }
