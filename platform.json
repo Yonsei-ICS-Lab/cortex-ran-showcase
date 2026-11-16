@@ -285,93 +285,57 @@
     }
   ],
   "team": {
-    "intro": "CORTEX-RAN is built by the ICS Lab at Yonsei University (led by Prof. Jemin Lee) together with academic and industry collaborators. Every project on this page is one piece of the same platform.",
+    "intro": "CORTEX-RAN is developed by the ICS Lab at Yonsei University, led by Prof. Jemin Lee. The team builds AI-native RAN control end to end: from LLM agents that turn operator intent into policy, through RIC applications, down to the radio running on real testbeds.",
     "members": [
       {
         "name": "Jemin Lee",
         "role": "Principal Investigator",
-        "focus": "",
-        "url": "https://sites.google.com/site/jeminleeweb/home"
+        "photo": "",
+        "bio": "",
+        "interests": [],
+        "links": {
+          "Lab website": "https://sites.google.com/site/jeminleeweb/home"
+        }
       },
       {
         "name": "Lingyan Bao",
         "role": "",
-        "focus": "",
-        "url": ""
+        "photo": "",
+        "bio": "",
+        "interests": [],
+        "links": {}
       },
       {
         "name": "Seungmin Sim",
         "role": "",
-        "focus": "",
-        "url": ""
+        "photo": "",
+        "bio": "",
+        "interests": [],
+        "links": {}
       },
       {
         "name": "Wonjoon Lee",
         "role": "",
-        "focus": "",
-        "url": ""
+        "photo": "",
+        "bio": "",
+        "interests": [],
+        "links": {}
       },
       {
         "name": "Jinhyeok Hwang",
         "role": "",
-        "focus": "",
-        "url": ""
+        "photo": "",
+        "bio": "",
+        "interests": [],
+        "links": {}
       },
       {
         "name": "Hyeonji Hwang",
         "role": "",
-        "focus": "",
-        "url": ""
-      },
-      {
-        "name": "Junhyeong Jo",
-        "role": "",
-        "focus": "",
-        "url": ""
-      }
-    ],
-    "collaborators": [
-      {
-        "name": "Seong-Lyun Kim",
-        "role": "",
-        "focus": "",
-        "url": ""
-      },
-      {
-        "name": "Youngpo Lee",
-        "role": "",
-        "focus": "",
-        "url": ""
-      },
-      {
-        "name": "Ngo Van Tuan",
-        "role": "",
-        "focus": "",
-        "url": ""
-      },
-      {
-        "name": "Nguyen Thanh Tam",
-        "role": "",
-        "focus": "",
-        "url": ""
-      },
-      {
-        "name": "Ngo Van Mao",
-        "role": "",
-        "focus": "",
-        "url": ""
-      },
-      {
-        "name": "Binbin Chen",
-        "role": "",
-        "focus": "",
-        "url": ""
-      },
-      {
-        "name": "Tony Quek",
-        "role": "",
-        "focus": "",
-        "url": ""
+        "photo": "",
+        "bio": "",
+        "interests": [],
+        "links": {}
       }
     ]
   }
