@@ -1,71 +1,161 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CORTEX-RAN · ICS Lab</title>
-  <link rel="stylesheet" href="assets/tokens.css?v=51f9c3cb">
-  <link rel="stylesheet" href="assets/site.css?v=91a5e524">
+  <title>CORTEX-RAN · ICS Lab, Yonsei University</title>
+  <meta name="description" content="CORTEX-RAN: an AI-native RAN control platform, from network intent to radio execution. ICS Lab, Yonsei University.">
+  <script>
+    // colour theme before the first paint: ?theme=light|dark (not saved), else the saved choice, else light
+    (function () {
+      var t = new URLSearchParams(location.search).get("theme");
+      if (t !== "light" && t !== "dark") { try { t = localStorage.getItem("cortex-theme"); } catch (e) { t = null; } }
+      document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+    })();
+  </script>
+  <link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=19c9f546">
   <link rel="icon" type="image/png" href="assets/icon.png">
-  <script type="module" src="assets/site.js?v=30136486"></script>
+  <script type="module" src="assets/site.js?v=f4c6e1ec"></script>
 </head>
-<body class="cx-page">
-  <nav class="nav">
-    <a class="nav-ics lab-link" href="https://sites.google.com/site/jeminleeweb/home" target="_blank" rel="noopener" title="ICS Lab website"><span class="badge">ICS</span><span class="full">ICS Lab · Yonsei</span></a>
-    <a class="nav-brand" href="#top"><span class="nav-mark"><img src="assets/icon.png" width="34" height="34" alt=""></span><b>CORTEX-RAN</b></a>
-    <div class="nav-links"><a href="#architecture">Architecture</a><a href="#platform">Platform</a><a href="#projects">Projects</a><a href="#roadmap">Roadmap</a><a href="#team">Team</a><a href="#publications">Publications</a></div>
-  </nav>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="hero" id="top">
-    <div class="hero-mark"><img src="assets/icon.png" width="120" height="120" alt=""></div>
-    <div class="hero-text">
-      <div class="cx-eyebrow" id="heroLab">ICS Lab</div>
-      <h1>CORTEX<span>-RAN</span></h1>
-      <p class="full" id="heroFull"></p>
-      <p class="tagline" id="heroTag"></p>
-      <div class="hero-stats" id="heroStats"></div>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#top" aria-label="CORTEX-RAN, back to top"><img src="assets/icon.png" width="30" height="30" alt=""><span>CORTEX<b>-RAN</b></span></a>
+      <nav class="menu" aria-label="Sections">
+        <a href="#architecture">Architecture</a><a href="#platform">Platform</a><a href="#projects">Projects</a><a href="#roadmap">Roadmap</a><a href="#team">Team</a><a href="#publications">Publications</a>
+      </nav>
+      <div class="top-end">
+        <a class="lab lab-link" href="https://sites.google.com/site/jeminleeweb/home" target="_blank" rel="noopener">ICS Lab <span aria-hidden="true">↗</span></a>
+        <div class="theme" role="group" aria-label="Colour theme">
+          <button type="button" data-theme-set="light" aria-pressed="true" title="Light theme">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+            <span>Light</span>
+          </button>
+          <button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z"/></svg>
+            <span>Dark</span>
+          </button>
+        </div>
+      </div>
     </div>
   </header>
 
-  <section class="sec" id="architecture">
-    <div class="sec-hd"><div class="cx-eyebrow">Architecture</div><h2>One platform, every control timescale</h2></div>
-    <p class="sec-lead">From a natural-language intent to radio execution: LLM agents and rApps decide policy, xApps control the RAN in near real time, dApps act inside the gNB. Projects plug into the layers they cover.</p>
-    <figure class="diagram"><img src="img/architecture.svg" alt="CORTEX-RAN reference architecture: intent, Non-RT RIC, Near-RT RIC, real-time and RAN layers with shared telemetry, interfaces, AI engine and platform services"></figure>
-  </section>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="kicker" id="heroLab">ICS Lab · Yonsei University</p>
+          <h1>CORTEX<span>-RAN</span></h1>
+          <p class="statement" id="heroTag"></p>
+          <p class="hero-full" id="heroFull"></p>
+          <div class="cta">
+            <a class="btn" href="#projects">Explore the projects</a>
+            <a class="btn btn-ghost" href="#architecture">See the architecture</a>
+          </div>
+          <a class="latest" id="latest" href="#publications" hidden><span class="latest-k">Latest paper</span><span class="latest-t" id="latestTitle"></span><span class="latest-go" aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-art"><img src="assets/icon.png" width="256" height="256" alt=""></div>
+      </div>
+      <div class="wrap"><div class="stats" id="heroStats"></div></div>
+    </section>
 
-  <section class="sec" id="platform">
-    <div class="sec-hd"><div class="cx-eyebrow">Platform</div><h2>What CORTEX stands for</h2></div>
-    <figure class="platform-photo" id="platformPhoto"></figure>
-    <div class="acronym" id="acronym"></div>
-  </section>
+    <section class="sec" id="architecture">
+      <div class="wrap">
+        <div class="sec-hd">
+          <p class="label">Architecture</p>
+          <h2>One platform, every control timescale</h2>
+          <p class="lead">From a natural-language intent to radio execution: LLM agents and rApps decide policy, xApps control the RAN in near real time, dApps act inside the gNB. Projects plug into the layers they cover.</p>
+        </div>
+        <figure class="fig">
+          <div class="fig-scroll">
+            <img class="for-light" src="img/architecture-light.svg?v=8edc24ce" loading="lazy" alt="CORTEX-RAN reference architecture: intent, Non-RT RIC, Near-RT RIC, real-time and RAN layers with shared telemetry, interfaces, AI engine and platform services">
+            <img class="for-dark" src="img/architecture.svg?v=931b79b0" loading="lazy" alt="CORTEX-RAN reference architecture: intent, Non-RT RIC, Near-RT RIC, real-time and RAN layers with shared telemetry, interfaces, AI engine and platform services">
+          </div>
+          <figcaption>Reference architecture<a class="for-light" href="img/architecture-light.svg?v=8edc24ce" target="_blank" rel="noopener">Open full size ↗</a><a class="for-dark" href="img/architecture.svg?v=931b79b0" target="_blank" rel="noopener">Open full size ↗</a></figcaption>
+        </figure>
+      </div>
+    </section>
 
-  <section class="sec" id="projects">
-    <div class="sec-hd"><div class="cx-eyebrow">Projects</div><h2>Projects</h2></div>
-    <div class="filters">
-      <div class="filter-group" role="group" aria-label="Filter by platform"><span class="filter-k">PLATFORM</span><div class="chips" id="fPlat"></div></div>
+    <section class="sec alt" id="platform">
+      <div class="wrap">
+        <div class="sec-hd">
+          <p class="label">Platform</p>
+          <h2>What CORTEX stands for</h2>
+        </div>
+        <figure class="platform-photo" id="platformPhoto" hidden></figure>
+        <div class="acronym" id="acronym"></div>
+        <h3 class="sub">Testbeds</h3>
+        <div class="testbeds" id="testbeds"></div>
+      </div>
+    </section>
+
+    <section class="sec" id="projects">
+      <div class="wrap">
+        <div class="sec-hd">
+          <p class="label">Projects</p>
+          <h2>Research built on CORTEX-RAN</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects by testbed"><span class="filter-k">Testbed</span><div class="chips" id="fPlat"></div></div>
+        <div class="cards" id="cards"></div>
+        <p class="empty" id="noMatch" hidden>No project matches this filter.</p>
+      </div>
+    </section>
+
+    <section class="sec alt" id="roadmap">
+      <div class="wrap">
+        <div class="sec-hd">
+          <p class="label">Roadmap</p>
+          <h2>Toward an AI-native end-to-end network</h2>
+          <p class="lead">Step by step from AI in single control loops to one intelligence across the RIC hierarchy, the RAN stack from PHY up, and the core network.</p>
+        </div>
+        <figure class="fig">
+          <div class="fig-scroll">
+            <img class="for-light" src="img/roadmap-light.svg?v=e58171d6" loading="lazy" alt="CORTEX-RAN roadmap: four phases from single-loop intelligence to an AI-native end-to-end network">
+            <img class="for-dark" src="img/roadmap.svg?v=406cc138" loading="lazy" alt="CORTEX-RAN roadmap: four phases from single-loop intelligence to an AI-native end-to-end network">
+          </div>
+          <figcaption>Roadmap<a class="for-light" href="img/roadmap-light.svg?v=e58171d6" target="_blank" rel="noopener">Open full size ↗</a><a class="for-dark" href="img/roadmap.svg?v=406cc138" target="_blank" rel="noopener">Open full size ↗</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec" id="team">
+      <div class="wrap">
+        <div class="sec-hd">
+          <p class="label">Team</p>
+          <h2>The CORTEX-RAN team</h2>
+          <p class="lead" id="teamIntro"></p>
+        </div>
+        <div id="pi"></div>
+        <div class="people" id="people"></div>
+      </div>
+    </section>
+
+    <section class="sec alt" id="publications">
+      <div class="wrap">
+        <div class="sec-hd">
+          <p class="label">Publications</p>
+          <h2>Papers</h2>
+        </div>
+        <ol class="papers" id="papers"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div class="foot-brand">
+        <img src="assets/icon.png" width="40" height="40" alt="">
+        <div><b>CORTEX-RAN</b><p id="footFull"></p></div>
+      </div>
+      <nav class="foot-col" aria-label="Platform"><h2>Platform</h2><a href="#architecture">Architecture</a><a href="#platform">Platform</a><a href="#roadmap">Roadmap</a></nav>
+      <nav class="foot-col" aria-label="Research"><h2>Research</h2><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#team">Team</a></nav>
+      <nav class="foot-col" aria-label="ICS Lab"><h2>ICS Lab</h2><a class="lab-link" href="https://sites.google.com/site/jeminleeweb/home" target="_blank" rel="noopener">Lab website ↗</a></nav>
     </div>
-    <div class="cards" id="cards"></div>
-    <p class="empty" id="noMatch" hidden>No project matches these filters.</p>
-  </section>
-
-  <section class="sec" id="roadmap">
-    <div class="sec-hd"><div class="cx-eyebrow">Roadmap</div><h2>Toward an AI-native end-to-end network</h2></div>
-    <p class="sec-lead">Step by step from AI in single control loops to one intelligence across the RIC hierarchy, the RAN stack from PHY up, and the core network.</p>
-    <figure class="diagram"><img src="img/roadmap.svg" alt="CORTEX-RAN roadmap: four phases from single-loop intelligence to an AI-native end-to-end network"></figure>
-  </section>
-
-  <section class="sec" id="team">
-    <div class="sec-hd"><div class="cx-eyebrow">Team</div><h2>The CORTEX-RAN team</h2></div>
-    <p class="sec-lead" id="teamIntro"></p>
-    <div id="pi"></div>
-    <div class="people" id="people"></div>
-  </section>
-
-  <section class="sec" id="publications">
-    <div class="sec-hd"><div class="cx-eyebrow">Publications</div><h2>Publications</h2></div>
-    <div class="cx-card info-card"><ol class="papers" id="papers"></ol></div>
-  </section>
-
-  <footer class="foot"><span><span id="footLab"></span> · <a class="lab-link" href="https://sites.google.com/site/jeminleeweb/home" target="_blank" rel="noopener">ICS Lab website ↗</a></span><span class="cx-muted">Project overview · ICS Lab, Yonsei University</span></footer>
+    <div class="wrap foot-bottom"><span id="footLab"></span><span>Project overview · ICS Lab, Yonsei University</span></div>
+  </footer>
 </body>
 </html>

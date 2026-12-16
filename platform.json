@@ -63,11 +63,21 @@
   ],
   "papers": [
     {
+      "title": "Multi-Timescale RAN Intelligent Control: Coordinating Network Slicing and Radio Unit Advanced Sleep Modes for Green O-RAN",
+      "authors": "L. Bao, S.-L. Kim, R. Jäntti, and J. Lee",
+      "venue": "arXiv preprint arXiv:2612.14800 [cs.NI], 2026",
+      "url": "",
+      "arxiv": "https://arxiv.org/abs/2612.14800",
+      "bibtex": "@misc{bao2026multitimescaleranintelligentcontrol,\n      title={Multi-Timescale RAN Intelligent Control: Coordinating Network Slicing and Radio Unit Advanced Sleep Modes for Green O-RAN},\n      author={Lingyan Bao and Seong-Lyun Kim and Riku Jäntti and Jemin Lee},\n      year={2026},\n      eprint={2612.14800},\n      archivePrefix={arXiv},\n      primaryClass={cs.NI},\n      url={https://arxiv.org/abs/2612.14800},\n}",
+      "project": "MT-JAS"
+    },
+    {
       "title": "LLM-hRIC: LLM-empowered Hierarchical RAN Intelligent Control for O-RAN",
       "authors": "L. Bao, S. Yun, J. Lee, and T. Q. S. Quek",
       "venue": "IEEE Communications Magazine, 2026",
       "url": "https://doi.org/10.1109/MCOM.001.2500315",
-      "arxiv": "https://arxiv.org/abs/2504.18062"
+      "arxiv": "https://arxiv.org/abs/2504.18062",
+      "project": "LLM-hRIC"
     }
   ],
   "architecture": {
